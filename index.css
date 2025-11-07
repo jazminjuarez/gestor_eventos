@@ -1,0 +1,81 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 20px;
+  background: #fde6f2;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #e6ccff;
+  box-shadow: 0 6px 18px rgba(182, 145, 255, 0.15);
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.form input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1.5px solid #d8b4fe;
+  background: #f8e8ff;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #c084fc;
+  box-shadow: 0 0 6px rgba(192, 132, 252, 0.6);
+}
+
+.form button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #ffadd2;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.form button:hover {
+  background: #ff77c4;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.event-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e6ccff;
+  background: #f7e9ff;
+  box-shadow: 0px 4px 10px rgba(182, 145, 255, 0.15);
+}
+
+.event-item button {
+  padding: 6px 10px;
+  background: #ff9eb6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.event-item button:hover {
+  background: #ff6f9e;
+}
